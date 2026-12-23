@@ -27,7 +27,7 @@ from aiogram.types import (
 
 
 ADMIN_ID = 8890211539
-BOT_TOKEN = os.getenv("BOT_TOKEN", "9150193921:AAENqRK9tYIeKWJhgCysPJh0zj3TD7A3xrQ").strip()
+BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
 CSV_PATH = Path(__file__).resolve().parent / "BD.csv"
 CSV_DELIMITER = "|"
 
